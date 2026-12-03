@@ -1,0 +1,15 @@
+# Build output
+dist/
+*.exe
+SHA256SUMS.txt
+
+# Intermediate resource files (the .syso files ARE committed)
+res/*.res
+*.obj
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,53 @@
+name: Bug report
+description: Something didn't work or caused a problem
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! If you lost network access, try **Repair network** in PerfPilot first, then restart.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: PerfPilot version
+      placeholder: "1.2.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows edition and build
+      description: Press Win+R, type `winver`
+      placeholder: "Windows 11 Pro 24H2, build 26100.2605"
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope used
+      options:
+        - Current user only
+        - All users on this PC
+        - Command line (--recommended)
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary file
+      description: Paste the contents of `C:\ProgramData\PerfPilot\PerfPilot-summary-<date>.txt` (or attach it). The full `.log` from the same folder helps too.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Antivirus, other tuning tools used before, screenshots…

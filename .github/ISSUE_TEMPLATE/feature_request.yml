@@ -1,0 +1,27 @@
+name: Feature or tweak request
+description: Suggest a new tweak or an improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like PerfPilot to do?
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How it works (for tweaks)
+      description: Registry keys, services, tasks or commands involved, and how to undo it.
+  - type: textarea
+    id: risk
+    attributes:
+      label: Side effects
+      description: What could stop working? Who should NOT use it?
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Checklist
+      options:
+        - label: It doesn't touch networking, GPU/drivers or security features (Defender, firewall, UAC, SmartScreen)
+          required: true
